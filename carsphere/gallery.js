@@ -10,5 +10,6 @@ for (const el of document.querySelectorAll("img[data-local]")) {
     if (el.closest(".brandmark")) el.closest(".brandmark").querySelector("span").hidden = true;
   }, {once:true});
   el.addEventListener("error", () => { el.hidden = true; }, {once:true});
+  el.loading = "eager";
   el.src = path;
 }
