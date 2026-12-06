@@ -60,3 +60,12 @@ Windows Companion Release: https://github.com/QuizFansStudio/DirectBeam/releases
 
 Note: Flirty Vibes official new project pages use /FlirtyVibes/; old /FunnyQuiz/ paths remain accessible as compatibility pages.
 Note: Google Play identity, account ownership, payments, app identifiers and signing keys are unchanged by the website migration.
+
+CarSphere: Music & Radio
+Package: com.quizfansstudio.carsphere
+Website: https://quizfansstudio.github.io/carsphere/
+Privacy Policy URL: https://quizfansstudio.github.io/carsphere/privacy.html
+Terms URL: https://quizfansstudio.github.io/carsphere/terms.html
+Support and data requests: https://quizfansstudio.github.io/carsphere/support.html#data-requests
+Google Play URL: https://play.google.com/store/apps/details?id=com.quizfansstudio.carsphere
+CarSphere reference updated: December 6, 2026. No in-app account creation. Verify current Play Console declarations, especially optional online voice recognition and Firebase diagnostics, before release.
