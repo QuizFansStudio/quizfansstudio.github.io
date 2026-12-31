@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "stations": [
+    {
+      "uuid": "7ac8b87c-3d0a-407a-8034-3eeff038ccb3",
+      "status": "featured",
+      "priority": 80,
+      "name": "Punnagai Vaanoli",
+      "url": "https://stream.punnagaivaanoli.com/live/",
+      "logo": "https://punnagaivaanoli.com/img/logo.webp",
+      "country": "Sri Lanka",
+      "language": "Tamil",
+      "genre": "talk",
+      "codec": "AAC+",
+      "bitrate": 320
+    }
+  ]
+}
